@@ -97,6 +97,6 @@ Getting a new Mac? Choose **RetroDrive > Deactivate License on This Mac…** on 
 
 ## Credits
 
-Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) and [Overture Maps Foundation](https://overturemaps.org) (ODbL/CDLA). Elevation from Copernicus DEM via [Open-Meteo](https://open-meteo.com). Weather from [MET Norway](https://www.met.no/en) (CC BY 4.0). Landmark texts from [Wikipedia](https://www.wikipedia.org) (CC BY-SA).
+Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) and [Overture Maps Foundation](https://overturemaps.org) (ODbL/CDLA). Elevation from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) on AWS Open Data (SRTM, GMTED, ETOPO1, EU-DEM © Copernicus and other sources). Weather from [MET Norway](https://www.met.no/en) (CC BY 4.0). Landmark texts from [Wikipedia](https://www.wikipedia.org) (CC BY-SA).
 
 © 2026 Morán Software. All rights reserved.
