@@ -25,9 +25,22 @@ macOS may show a security warning the first time, because the app is not notariz
 - **Live weather and daylight.** The sky, sun, rain and snow follow the real weather and time in the city you drive in. Wipers included.
 - **A tiny tour guide.** Drive past a landmark and a short Wikipedia card tells you what it is.
 - **Three cameras.** A pixel-art cockpit with a digital speedometer, GPS map and rear-view mirror; a chase cam; and an aerial view that floats high above the city.
-- **Retro look, modern 3D.** Low internal resolution, visible pixels, Bayer dithering, bloom, fog and a warm palette with blue and purple shadows.
+- **Street life.** Sidewalks, real crosswalks, traffic lights, bus stops, benches, fences and parked cars along the kerb. House numbers on the facades, lane markings, and the real speed limit shown next to your speedometer.
+- **Out in the country.** Forests, fields, meadows, wetlands and bare rock from satellite land cover. Railways and tram lines with sleepers, rails and catenary poles.
+- **A living world.** Deer, moose, foxes and hares graze in the fields and run when you come close. Birds circle over town, gulls follow the water, clouds drift past and cast their shadows on the ground, and shooting stars cross the night sky.
+- **Know where you are.** A "Welcome to" sign when you drive into a new town, and the name of each district as you pass through it.
+- **Feels like a car.** Gears with real shift kicks, grip that runs out in fast corners, handbrake slides, less grip on cobblestones, grass and wet roads, and body roll you can feel in the cockpit. Tyres squeal at the limit.
+- **Retro look, modern 3D.** Low internal resolution, visible pixels, Bayer dithering, bloom, fog, real sun shadows and a warm palette with blue and purple shadows.
 
 ![Old Town at golden hour](images/oldtown_golden.png)
+
+![Wildlife at sunset](images/countryside_wildlife.png)
+
+![Long shadows over Malmö](images/malmo_shadows.png)
+
+![Welcome to Shibuya](images/shibuya_welcome.png)
+
+![Golden hour on Avenue B, Manhattan](images/manhattan_golden.png)
 
 ![Aerial view](images/oldtown_aerial.png)
 
